@@ -1,3 +1,13 @@
+# Table of content
+
+* [Overview](#overview)
+* [Betting on corners](#betting-on-corners)
+* [Minutes of corners](#minutes-of-corners)
+* [Average corners data](#average-corners-data)
+* [Types of corners statistics](#types-of-corners-statistics)
+* [Corners statistics analysis tools](#corners-statistics-analysis-tools)
+* [Corners stats presence](#corners-stats-presence)
+
 # Overview
 
 The service of professional football statistics Corner-stats.com provides statistics on corners, as well as tools for the stats analysis. Corners statistics on Corner-stats.com are available for most tournaments and teams. To view statistics on corners, open the Corners tabs on the tournament, team or match page.
