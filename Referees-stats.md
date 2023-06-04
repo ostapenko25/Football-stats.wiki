@@ -1,9 +1,10 @@
 # Table of content
 
-1. [Overview](#Overview)
-2. [Tournament page](#Tournament page)
-3. [Referee page](#Referee page)
-4. [Match page](#Match page)
+1. [Overview](#overview)
+2. [Tournament page](#tournament-page)
+3. [Referee page](#referee-page)
+4. [Match page](#match-page)
+
 
 # Overview
 
